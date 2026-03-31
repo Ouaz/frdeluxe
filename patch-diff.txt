@@ -1,7 +1,7 @@
 --- Traduction vanilla de Caesar III
 +++ Traduction FrDeluxe de Caesar III
 
-1200 modifications.
+1201 modifications.
 
 @@ -6,7 +6,7 @@
 -   <string id="5">Quitter
@@ -540,6 +540,8 @@
 +   <string id="9">industries actives dans la cité
 +   <string id="10">industrie suspendue dans la cité
 +   <string id="11">industries suspendues dans la cité
+-   <string id="15">en stock dans les entrepôts de la cité
++   <string id="15">dans les entrepôts de la cité
 
 @@ -1377,10 +1377,10 @@
 -   <string id="22">Prix d'achat
