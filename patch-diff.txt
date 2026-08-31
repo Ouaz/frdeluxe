@@ -911,7 +911,7 @@
 +   <string id="0">Messages de vos scribes
 +   <string id="1">Vous n'avez actuellement aucun message à lire. Au cours de l'évolution de la cité ou lorsque l'Empereur vous demandera des biens, des messages seront affichés ici.
 -   <string id="4">Cliquez sur un message pour le lire. Faites un clic droit sur un message pour l'effacer.
-+   <string id="4">Lire un message avec un clic gauche. Effacer un message avec un clic droit.
++   <string id="4">Lire un message avec un clic gauche.  Effacer un message avec un clic droit.
 -   <string id="2">Emigrant
 +   <string id="2">Émigrant
 
