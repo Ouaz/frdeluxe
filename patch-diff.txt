@@ -35,7 +35,7 @@
 -   <string id="11">Allez dans l'écran de gestion des armées et assignez des légions opérationnelles au service de l'empire.
 +   <string id="11">Demandez au conseiller militaire d'assigner des légions opérationnelles au service de l'Empire
 -   <string id="15">Etes-vous sûr de vouloir supprimer ce fort ?
-+   <string id="15">Êtes-vous sûr de vouloir supprimer ce fort ?
++   <string id="15">Voulez-vous vraiment supprimer ce fort ?
 -   <string id="17">Veuillez mettre le CD de Caesar III dans votre lecteur de CD-ROM
 +   <string id="17">Veuillez insérer le CD de Caesar III dans votre lecteur de CD-ROM
 
